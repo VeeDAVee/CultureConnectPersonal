@@ -9,7 +9,7 @@ struct ContentView: View {
             Cuisine(name: "Mexican", assetName: "hispanic", subtitle: "")
     ]
         
-   
+   //Hi
     
     var body: some View {
         NavigationStack{
