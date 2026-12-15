@@ -9,6 +9,7 @@ struct ContentView: View {
             Cuisine(name: "Mexican", assetName: "hispanic", subtitle: "")
     ]
         
+    //Comment from Mentor 
     
     var body: some View {
         NavigationStack{
